@@ -1,0 +1,117 @@
+.banner{
+    background-image: url("../img/98fb219fa11f805aade2224f1d6658764a2395df.jpg");
+    height: 316px;
+    background-position: center;
+}
+
+.filter{
+    background-color: #F9F1E7;
+}
+.filter .container{
+    width: 100%;
+}
+.listProduct{
+    padding: 30px;
+}
+.productImage .vienimg{
+    width: 100%;
+    height: 100%;
+}
+.productImage .vienimg img{
+    width: 100%;
+    height: 100%;
+}
+
+.productDes{
+    padding: 30px 10px;
+    background-color: #F4F5F7;
+}
+
+.productDiscount{
+    background-color: green;
+    color: white;
+    width: 30px;
+    height: 30px;
+    border-radius: 100%;
+    font-size: 11px;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    top: 20px;
+    right: 20px;
+}
+
+.pagnigation{
+    padding: 40px 0px;
+}
+.pagination-page{
+    padding: 16px 20px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+
+    background-color: #F9F1E7;
+}
+.pagination-page.active{
+    background-color: #B88E2F;
+    color: white;
+}
+.nearFooter{
+    background-color: #FAF3EA;
+    padding: 30px;
+}
+footer{
+    padding: 40px 0px;
+}
+
+.cart{
+    display: block;
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+.cart .container{
+    height: 100%;
+}
+.cartMain{
+    width: 30vw;
+    height: 100%;
+    padding: 10px 30px;
+    margin-left: auto;
+}
+.cartTop p{
+    border-bottom: 1px solid #ddd;
+    padding: 20px 0px;
+}
+.cartProductDetail span:last-child{
+    font-weight: bold;
+    color: #B88E2F;
+}
+.cartProducts{
+    height: 70%;
+}
+
+.cartButtons{
+    padding: 30px 0px;
+    border-top: 1px solid #ddd;
+}
+.cartButton{
+    padding: 5px 20px;
+    border-radius: 20px;
+    background: transparent;
+    border: 2px solid black;
+}
+
+
+/* Filter */
+.filter{
+    padding: 20px 45px;
+}
+.filterTool p{
+    border-left: 1px solid black;
+}
+.filterSearch input{
+    width: 100px;
+}
+/* End filter */

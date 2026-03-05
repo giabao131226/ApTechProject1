@@ -1,0 +1,13 @@
+
+.Contact{
+   padding: 50px 120px;
+}
+.ContactHeader{
+    padding-bottom: 40px;
+}
+.ContactForm input{
+    border: 1px solid #ddd;
+}
+.ContactForm input[name="message"]{
+    padding-bottom: 60px;
+}

@@ -1,0 +1,37 @@
+:root{
+    --text-color-cart: #BC943B;
+}
+.text-cart-price{
+    color: var(--text-color-cart);
+}
+.Cart{
+    padding: 70px;
+}
+.cartLeft th{
+    background-color: #F9F1E7;
+}
+table,thead,tbody,th,td{
+    border: none;
+}
+.cartLeft th{
+    padding: 20px 0px;
+}
+.cartLeft input{
+    width: 40%;
+    padding-left: 7px;
+    border-radius: 5px;
+}
+.CartTotal{
+    background-color: #FAF3EA;
+    padding: 30px;
+}
+.CartTotalContainer p{
+    margin-bottom: 40px;
+}
+.CartTotal button{
+    padding: 15px 50px;
+    font-weight: bold;
+    font-size: 20px;
+    border-radius: 10px;
+    margin-top: 40px;
+}
