@@ -1,0 +1,14 @@
+
+.Blog{
+    padding: 30px 100px;
+}
+.status span{
+    border-bottom: 1px solid black;
+    padding-bottom: 5px;
+}
+
+.formSearch div{
+    border: 1px solid #ddd;
+    border-radius: 10px;
+
+}
